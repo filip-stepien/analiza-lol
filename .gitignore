@@ -1,0 +1,15 @@
+# Środowisko uv / Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Edytory i system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
